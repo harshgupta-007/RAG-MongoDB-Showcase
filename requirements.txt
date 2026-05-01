@@ -1,0 +1,10 @@
+pymongo
+langchain
+langchain-google-genai
+langchain-community
+langchain-mongodb
+langchain-text-splitters
+sentence-transformers
+pypdf
+jupyter
+python-dotenv
